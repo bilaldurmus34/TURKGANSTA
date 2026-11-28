@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <meta name="theme-color" content="#0b0f17" />
+  <title>TÜRKİYE 81: Açık Dünya FPS</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="gameCanvas"></canvas>
+
+  <div id="menuOverlay" class="overlay">
+    <div class="menu-box">
+      <span class="badge-tr">TÜRKİYE 81 İL • AÇIK DÜNYA FPS</span>
+      <h1>TÜRKİYE 81: OPERASYON</h1>
+      <p>01 Adana'dan 81 Düzce'ye tüm illerde gerçekçi açık dünya aksiyonu, araç sürüşü ve FPS görevleri.</p>
+
+      <div class="grid-2">
+        <div class="fld">
+          <label>Şehir Seçin (81 İl)</label>
+          <select id="citySelect"></select>
+        </div>
+        <div class="fld">
+          <label>Atmosfer &amp; Zaman</label>
+          <select id="weatherSelect">
+            <option value="day">☀️ Parlak Gün Işığı</option>
+            <option value="sunset">🌅 Altın Gün Batımı</option>
+            <option value="overcast">🌫️ Bulutlu &amp; Sisli</option>
+          </select>
+        </div>
+      </div>
+
+      <button id="startBtn" class="btn btn-play">OPERASYONA BAŞLA</button>
+
+      <div class="controls-info">
+        <b>PC Kontrolleri:</b> <b>W-A-S-D</b> Yürü • <b>Shift</b> Depar • <b>Space</b> Zıpla • <b>Mouse</b> Nişan • <b>Sol Tık</b> Ateş • <b>Sağ Tık</b> Dürbün • <b>R</b> Şarjör • <b>1-4</b> Silahlar • <b>E</b> Araca Bin/İn • <b>M</b> Şehir Değiştir
+      </div>
+    </div>
+  </div>
+
+  <div id="hud">
+    <div class="hud-top-left">
+      <div class="hud-city" id="hudCity">34 İSTANBUL • MARMARA</div>
+      <div class="hud-mission" id="hudMission">Görev: Bölgedeki hedefleri temizle (0/5)</div>
+    </div>
+
+    <div class="hud-top-right">
+      <div class="stars" id="hudStars">☆☆☆☆☆</div>
+      <div class="cash" id="hudCash">₺ 0</div>
+      <div style="font-size:11px;color:#94a3b8;margin-top:2px" id="hudVehHint">[E] Yakındaki Araca Bin</div>
+    </div>
+
+    <div id="toast"></div>
+    <div id="crosshair"></div>
+    <div id="scopeOverlay"></div>
+
+    <div class="hud-bot-left">
+      <div style="font-size:11px;font-weight:700;color:#10b981">SAĞLIK <span id="hpVal">100</span></div>
+      <div class="bar-wrap"><div class="bar-hp" id="hpBar"></div></div>
+      <div style="font-size:11px;font-weight:700;color:#38bdf8">ZIRH <span id="arVal">100</span></div>
+      <div class="bar-wrap" style="margin-bottom:0"><div class="bar-ar" id="arBar"></div></div>
+    </div>
+
+    <div class="hud-bot-right">
+      <div class="wep-name" id="wepName">[2] MPT-76 PİYADE TÜFEĞİ</div>
+      <div class="ammo-txt" id="ammoTxt">30 / 120</div>
+    </div>
+  </div>
+
+  <div id="mobControls">
+    <button class="mob-btn" id="btnFwd" style="bottom:135px;left:68px">▲</button>
+    <button class="mob-btn" id="btnBack" style="bottom:25px;left:68px">▼</button>
+    <button class="mob-btn" id="btnLeft" style="bottom:80px;left:14px">◀</button>
+    <button class="mob-btn" id="btnRight" style="bottom:80px;left:122px">▶</button>
+    <button class="mob-btn" id="btnFire" style="bottom:90px;right:24px;width:68px;height:68px;background:rgba(239,68,68,.75)">ATEŞ</button>
+    <button class="mob-btn" id="btnReload" style="bottom:22px;right:96px">R</button>
+    <button class="mob-btn" id="btnCar" style="bottom:22px;right:24px">ARAÇ</button>
+    <button class="mob-btn" id="btnCity" style="top:72px;right:16px;width:46px;height:46px">İL</button>
+  </div>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>
