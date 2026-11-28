@@ -1,4 +1,3 @@
-import * as THREE from "https://jsdelivr.net";
 
 const PROVINCES = [
   "01 Adana|Akdeniz","02 Adıyaman|Güneydoğu","03 Afyonkarahisar|Ege","04 Ağrı|Doğu Anadolu",
