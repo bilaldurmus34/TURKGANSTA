@@ -1,0 +1,20 @@
+{
+  "name": "TÜRKİYE 81: Açık Dünya FPS",
+  "short_name": "TÜRKİYE 81",
+  "description": "81 ilin tamamında geçen gerçekçi 3D açık dünya aksiyon, araç sürüşü ve FPS oyunu.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b0f17",
+  "theme_color": "#0b0f17",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
